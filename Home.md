@@ -1,1 +1,1 @@
-Welcome to the hurk wiki!
+[Hurkpage](https://github.com/baspeeters/hurk/wiki/Hurkpage)
